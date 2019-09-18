@@ -1,3 +1,22 @@
+GlslViewer is a flexible console-base OpenGL Sandbox to display 2D/3D shaders with out the need of an UI. You can definitely make your own UI or wrapper using the Python module or any other tool that communicates back/forth with glslViewer thought the standard POSIX console In/Out.
+
+GlslViewer support both 2D shaders and/or 3D shaders when a geometry (PLY/OBJ) is provided.
+
+![](https://github.com/patriciogonzalezvivo/glslViewer/blob/master/images/scene.png)
+
+GlslViewer gives support to:
+
+* fragment and vertex shaders on GLSL 120 (compatible with WebGL 1.0 and OpenGL ES 2.0)
+* resolve `#include` dependencies
+* adding/deleting `#defines`, plus a rich set of automatically generated set of defines.
+* adding/deleting uniforms (float, int, vec2, vec3 and vec4)
+* import of Textures
+* import of Cubemaps and spherical harmonics
+* import PLY/OBJ (with materials)
+* hot reload of files on changes
+* One default light and one default camera
+* Interactive commands thought POSIX console IN/OUT 
+
 ## 1. Loading a single Fragment shader
 
 In the most simple scenario you just want to load a fragment shader. For that you need to:
