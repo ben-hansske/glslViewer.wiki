@@ -155,17 +155,25 @@ u_myVec3,0.0,0.5,0.0
 
 * `files`                           return a list of files.
 
-* `buffers`                         return a list of buffers as their uniform name.
+* `buffers[,on|off]`                return a list of buffers as their uniform name, if it's `on` it will show them on screen.
+
+* `models`                          return a list of all models
+
+* `model,<NAME>`                    return a list of mesh properties, vertex attributes and defines for a given model
+
+* `materials`                       return a list defines for a given material
+
+* `material,<NAME>`                 return the defines for a given model
 
 * `defines`                         return a list of active defines
 
-* `define,<KEYWORD>`                add a define to the shader
+* `define,<KEYWORD>[,<VALUE>]`      add a define to the shader
 
 * `undefine,<KEYWORD>`              remove a define on the shader
 
 * `uniforms[,all|active]`           return a list of all uniforms and their values or just the one active (default).
 
-* `textures`                        return a list of textures as their uniform name and path.
+* `textures[,on|off]`               return a list of textures as their uniform name and path. If it's `on` will show them on screen
 
 * `camera_distance[,<dist>]`        get or set the camera distance to the target.
 
