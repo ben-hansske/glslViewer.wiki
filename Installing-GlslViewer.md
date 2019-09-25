@@ -82,7 +82,7 @@ sudo make install
 
 This was tested on Fedora 28.
 
-### Installing on Raspberry Pi
+### Installing on Raspberry Pi < 4
 
 Get [Raspbian](https://www.raspberrypi.org/downloads/raspbian/), a Debian-based Linux distribution made for Raspberry Pi and then do:
 
@@ -101,6 +101,36 @@ cd glslViewer
 make
 sudo make install
 ```
+
+### Installing on Raspberry Pi 4
+Raspberry Pi 4, at the moment of writing this, has no full KMS driver, because the GPU is different from the previous ones. Instead of using the vc libraries, you will need to use the DRM/GBM.
+
+You need a GCC compiler, GDM, EGL, and GLES library. The GCC compiler is already included in the Raspbian image. To install the other libraries, simply run:
+
+```
+sudo apt-get install libegl1-mesa-dev libgbm-dev libgles2-mesa-dev
+```
+
+You will also need to connect your Raspberry Pi to a screen. The boot config from /boot/config.txt that I have used for my tests, if it helps in any way:
+
+```
+dtoverlay=vc4-fkms-v3d
+max_framebuffers=2
+hdmi_force_hotplug=1
+hdmi_group=2
+hdmi_mode=81
+```
+
+Then compile the code yourself:
+
+```bash
+cd ~
+git clone http://github.com/patriciogonzalezvivo/glslViewer
+cd glslViewer
+make
+sudo make install
+```
+
 
 ### Installing on Arch Linux
 
