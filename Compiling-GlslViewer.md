@@ -206,7 +206,7 @@ make install
 ### F. Compiling on Windows
 
 
-* Download [Visual Studio 2019](https://visualstudio.microsoft.com/vs/)
+* Download [Visual Studio 2019](https://visualstudio.microsoft.com/vs/) and install. Make sure to check "Desktop development with C++" and "Universal Windows Platform development"
 ![vs2019](https://github.com/patriciogonzalezvivo/glslViewer/blob/master/images/vs2019.png)
 
 * Clone the entire repository
