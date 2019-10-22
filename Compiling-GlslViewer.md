@@ -63,7 +63,7 @@ make -j 4
 sudo make install
 ```
 
-### A.a Making a Debian package
+### *) A not on making a Debian package
 
 After following the previous steps install the following dependencies:
 
