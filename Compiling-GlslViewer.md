@@ -1,6 +1,6 @@
 There are three ways to compile glslViewer, width:
 
-* GLFW windowing system (Linux and MacOS)
+* GLFW windowing system (Linux, MacOS and Windows)
 
 * GBM Linux direct rendering manager or DRM (Linux only, default in RaspberryPI 4)
 
@@ -205,10 +205,18 @@ make install
 
 ### F. Compiling on Windows
 
-* git clone 
-* git submodule update --init 
-* Download premake from https://github.com/premake/premake-core/releases 
+* Clone the entire repository
+
+```
+git clone https://github.com/patriciogonzalezvivo/glslViewer.git
+git submodule update --init
+```
+
+* Download premake from `https://github.com/premake/premake-core/releases`
 * Extract premake exe in the prj folder
-* In the same folder run premake5.exe vs2019
+* In the same folder run: 
+```
+premake5.exe vs2019
+```
 * Open the generated project with Visual Studio 2019 
 * Compile and run
