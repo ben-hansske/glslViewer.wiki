@@ -1,12 +1,12 @@
-There are three ways to compile glslViewer, width:
+There are three drivers to use when create the OpenGL context and GlslViewer is compiled under one of them:
 
-* GLFW windowing system (Linux, MacOS and Windows)
+* **GLFW** windowing system (Linux, MacOS and Windows)
 
-* GBM Linux direct rendering manager or DRM (Linux only, default in RaspberryPI 4)
+* **GBM** Linux direct rendering manager or DRM (Linux only, default in RaspberryPI 4)
 
-* Vide Core IV drivers or VC (default for Raspberry PI previous to v4)
+* **Vide Core IV** drivers (default for Raspberry PI previous to v4)
 
-Although the `Makefile` will choose the best one for your OS, you can force to compile in each one of them by specifying the `DRIVER=` argument to `glfw`, `gbm` or `vc`. So it looks like this:
+Although the `Makefile` will choose the best one for your OS (except Windows that requires [preMake](https://premake.github.io/) ), you can force the make script to specifying one by using the `DRIVER=` argument follow by: `glfw`, `gbm` or `vc`. So it might looks like:
 
 ```
 make DRIVER=glfw
@@ -17,7 +17,16 @@ make DRIVER=vc
 
 This is particularly useful when compiling for the RaspberryPi because depending you want to use it in an X11 environment or directly from the console. Also depends the version of the GPU chip and/or you have full or Fake KMS enabled.
 
-GLFW and GBM are the main dependency you should install before compiling. The rest are provided with GlslViewer. Depending your OS and distribution you can get them though a package manager or compiling them by source. Following you will find different formulas that have work for other people. Please note, note you need to install the GIT client by your self.
+GLFW and GBM are the main dependency you should install before compiling. The rest are provided with GlslViewer. Depending on your OS and distribution you can get them though a package manager or compiling them by source. Following you will find different formulas that have work for other people. 
+
+A [Ubuntu](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling-GlslViewer#a-compiling-on-ubuntu-and-other-debian-distributions-with-glfw)
+B [Fedora](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling-GlslViewer#b-compiling-on-fedora-distributions-with-glfw)
+C [Raspbian](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling-GlslViewer#c-compiling-for-raspberrypi-with-glfw-gbm-or-vc)
+D [Arch](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling-GlslViewer#d-compiling-on-arch-linux)
+E [MacOS](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling-GlslViewer#e-compiling-on-macos)
+F [Windows 10](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling-GlslViewer#f-compiling-on-windows)
+
+**Note:** you need to install the GIT client by your self
 
 
 ## A. Compiling on Ubuntu and other Debian distributions (with GLFW)
@@ -94,13 +103,13 @@ sudo make install
 
 ## C. Compiling for RaspberryPi (with GLFW, GBM or VC)
 
-Every now and then I provide Raspbian with the latest build, so you don't need to do more than:
+Although you can install GlslViewer from `apt` they are usually outdated:
 
 ```bash
 sudo apt-get install glslviewer
 ```
 
-But I highly recommend compiling from source with one of the following options.
+So I highly recommend compiling from source with one of the following options.
 
 ### C.a Compiling through GLFW (any RaspberryPi)
 
