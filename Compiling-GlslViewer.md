@@ -217,10 +217,10 @@ git submodule update --init
 ```
 
 * Download [PreMake 5.0](https://github.com/premake/premake-core/releases)
-* Extract `premake.exe` in the `prj/` folder
-* In the same folder run: 
+* Extract `premake.exe` in the `glslViewer/` folder
+* Run: 
 ```
 premake5.exe vs2019
 ```
-* Open the generated project with Visual Studio 2019 
+* Open the generated project (`glslViewer.sln`) with Visual Studio 2019
 * Compile and run
