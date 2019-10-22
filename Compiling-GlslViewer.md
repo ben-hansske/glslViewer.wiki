@@ -207,6 +207,8 @@ make install
 
 
 * Download [Visual Studio 2019](https://visualstudio.microsoft.com/vs/)
+![vs2019](https://github.com/patriciogonzalezvivo/glslViewer/blob/master/images/vs2019.png)
+
 * Clone the entire repository
 
 ```
