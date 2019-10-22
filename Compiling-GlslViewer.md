@@ -205,6 +205,8 @@ make install
 
 ### F. Compiling on Windows
 
+
+* Download [Visual Studio 2019](https://visualstudio.microsoft.com/vs/)
 * Clone the entire repository
 
 ```
@@ -212,8 +214,8 @@ git clone https://github.com/patriciogonzalezvivo/glslViewer.git
 git submodule update --init
 ```
 
-* Download premake from `https://github.com/premake/premake-core/releases`
-* Extract premake exe in the prj folder
+* Download [PreMake 5.0](https://github.com/premake/premake-core/releases)
+* Extract `premake.exe` in the `prj/` folder
 * In the same folder run: 
 ```
 premake5.exe vs2019
