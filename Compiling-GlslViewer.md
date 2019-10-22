@@ -194,7 +194,7 @@ brew upgrade
 brew install glslviewer
 ```
 
-** Important Note ** : If `glfw3` was installed before, after running the code above, remove `glfw3` and try:
+**Important Note** : If `glfw3` was installed before, after running the code above, remove `glfw3` and try:
 
 ```bash
 brew install glfw3 pkg-config
