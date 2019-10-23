@@ -28,6 +28,11 @@ You can also load both fragments and vertex shaders. Of course modifying a verte
 glslViewer examples/head.frag examples/head.vert examples/head.ply
 ```
 
+### 2.1 Load a model and edit the default PBR shader
+
+[![Watch the video](https://img.youtube.com/vi/okZ5dOrxgZ8/maxresdefault.jpg)](https://www.youtube.com/watch?v=okZ5dOrxgZ8)
+
+
 ## 3. Loading Textures
 
 You can load PNGs and JPEGs images to a shader. They will be automatically loaded and assigned to a uniform name according to the order they are passed as arguments: ex. `u_tex0`, `u_tex1`, etc. Also the resolution will be assigned to `vec2` uniform according to the texture uniform's name: ex. `u_tex0Resolution`, `u_tex1Resolution`, etc.
