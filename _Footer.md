@@ -1,1 +1,0 @@
-install glsl viewer python@2
