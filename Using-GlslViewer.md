@@ -6,13 +6,13 @@ In the most simple scenario you just want to load a fragment shader. For that yo
 
 ```bash
 cd examples
-glslViewer test.frag
+glslViewer 2D/00_tests/test.frag
 ```
 
 * Then edit the shader with your favorite text editor.
 
 ```bash
-vim test.frag
+vim 2D/00_tests/test.frag
 ```
 
 **Note**: In RaspberryPi you can avoid taking over the screen by using the `-l` flags so you can see the console. Also you can edit the shader file through ssh/sftp.
@@ -25,7 +25,7 @@ vim test.frag
 You can also load both fragments and vertex shaders. Of course modifying a vertex shader makes no sense unless you load an interesting geometry. That's why `glslViewer` can load `.ply` files. Try doing:
 
 ```bash
-glslViewer examples/head.frag examples/head.vert examples/head.ply
+glslViewer 3D/00_pipeline/00_background.frag 3D/00_pipeline/head.ply
 ```
 
 ### 2.1 Load a model and edit the default PBR shader
@@ -38,7 +38,7 @@ glslViewer examples/head.frag examples/head.vert examples/head.ply
 You can load PNGs and JPEGs images to a shader. They will be automatically loaded and assigned to a uniform name according to the order they are passed as arguments: ex. `u_tex0`, `u_tex1`, etc. Also the resolution will be assigned to `vec2` uniform according to the texture uniform's name: ex. `u_tex0Resolution`, `u_tex1Resolution`, etc.
 
 ```bash
-glslViewer examples/test.frag examples/test.png
+glslViewer 2D/00_tests/test.frag 2D/00_tests/test.png
 ```
 
 In case you want to assign custom names to your textures uniforms you must specify the name with a flag before the texture file. For example to pass the following uniforms `uniform sampled2D imageExample;` and  `uniform vec2 imageExampleResolution;` is defined in this way:
@@ -77,9 +77,9 @@ Beside for texture uniforms other arguments can be add to `glslViewer`:
 
 * `-D<KEYWORD>` add system `#define`s directly from the console argument
 
-* `-<texture_uniform_name> <texture>.(png|jpg|hdr)`: add textures associated with different `uniform sampler2D` names
+* `-<texture_uniform_name> <texture>.(png|jpg|hdr)` add textures associated with different `uniform sampler2D` names
 
-* `-c <environmental_map>.(png/jpg/hdr)`: load a environmental map (cubemap or sphericalmap) 
+* `-c <environmental_map>.(png/jpg/hdr)` load a environmental map (cubemap or sphericalmap) 
 
 * `-vFlip` all textures after will be flipped vertically
 
@@ -91,7 +91,7 @@ Beside for texture uniforms other arguments can be add to `glslViewer`:
 
 ## Console IN commands
 
-![](images/01.gif)
+![](https://github.com/patriciogonzalezvivo/glslViewer/blob/master/images/01.gif)
 
 Once glslViewer is running the CIN is listening for some commands, so you can pass data through regular *nix pipes.
 
@@ -105,7 +105,7 @@ u_myVec3,0.0,0.5,0.0
 ...
 ```
 
-**Note** that there is a distinction between `int`and `float`so remember to put `.` (floating points) to your values.
+**Note** that there is a distinction between `int` and `float` so remember to put `.` (floating points) to your values.
 
 * `help[,<command>]`                print help for one or all command
 
@@ -133,11 +133,11 @@ u_myVec3,0.0,0.5,0.0
 
 * `date`                            return `u_date` as YYYY, M, D and Secs.
 
-* `frag[,<line_number>|<filename>]` returns a line or save the entire fragment shader source code.
+* `frag[,<line_number>|<filename>]` return a line or save the entire fragment shader source code.
 
-* `vert[,<line_number>|<filename>]` returns a line or save the entire vertex shader source code.
+* `vert[,<line_number>|<filename>]` return a line or save the entire vertex shader source code.
 
-* `dependencies[,vert|frag]`        returns a list of all the dependencies of the vertex o fragment shader or both.
+* `dependencies[,vert|frag]`        return a list of all the dependencies of the vertex or fragment shader or both.
 
 * `files`                           return a list of files.
 
@@ -165,8 +165,8 @@ u_myVec3,0.0,0.5,0.0
 
 * `camera_position[,<x>,<y>,<z>]`   get or set the camera position.
 
-* `screenshot[,<filename>]`         saves a screenshot to a filename.
+* `screenshot[,<filename>]`         save a screenshot to a filename.
 
-* `sequence,<A_sec>,<B_sec>`        saves a sequence of images from A to B second.
+* `sequence,<A_sec>,<B_sec>`        save a sequence of images from A to B second.
 
 * `q`, `quit` or `exit`:            close glslViewer
