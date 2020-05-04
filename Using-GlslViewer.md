@@ -52,16 +52,9 @@ glslViewer shader.frag -imageExample image.png
 Beside for texture uniforms other arguments can be add to `glslViewer`:
 
 * `-x <pixels>` set the X position of the billboard on the screen
-
 * `-y <pixels>` set the Y position of the billboard on the screen
-
 * `-w <pixels>` or `--width <pixels>`  set the width of the billboard
-
 * `-h <pixels>` or `--height <pixels>` set the height of the billboard
-
-* `-s <seconds>` exit app after a specific amount of seconds
-
-* `-o <image.png>` save the viewport to an image file before
 
 * `-e <command>` execute command when start. Multiple `-e` flags can be chained
 
