@@ -78,7 +78,8 @@ to build a native debian package:
 
 ```bash
 cd glslViewer
-fakeroot dh binary
+dch -v [version_number]
+debuild -us -uc
 cd ..
 sudo dpkg -i glslviewer_1.5_amd64.deb
 ```
