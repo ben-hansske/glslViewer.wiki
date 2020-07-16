@@ -63,29 +63,6 @@ make -j 4
 sudo make install
 ```
 
-### Note on making a Debian package
-
-After following the previous steps install the following dependencies:
-
-```bash
-sudo apt-get update
-sudo apt-get upgrade
-sudo apt-get install libglfw3-dev xorg-dev libglu1-mesa-dev dh-make fakeroot build-essential
-```
-
-Then inside `glslViewer` folder follow this instructions instructions to use deb-helper
-to build a native debian package:
-
-```bash
-cd glslViewer
-dch -v [version_number]
-debuild -us -uc
-cd ..
-sudo dpkg -i glslviewer_1.5_amd64.deb
-```
-(The arch part of the .deb filename will differ on other cpu architectures.)
-
-
 ## B. Compiling on Fedora distributions (with GLFW)
 
 Install the GLFW 3 library, build tools are already included in the base install.
