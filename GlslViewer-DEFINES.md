@@ -3,14 +3,15 @@ Beside the defines you can pass as an argument using `-D[define]` you can relay 
 
 * `GLSLVIEWER <GLSLVIEWER_VERSION_WOUT_DOTS>`: you can use it to tell your shader it's being render in GlslViewer.
 
-Depending on the platform
-
+## Platform defines
+ 
 * `PLATFORM_OSX`: added only on MacOS/OSX platforms.
 
 * `PLATFORM_RPI`: added only only on RaspberryPi devices.
 
 * `PLATFORM_LINUX`: added only in i86 and 64bit Linux platforms.
 
+## Buffers and Render Passes
 The following defines fork and reuse the same shader program in different passes
 
 * `BACKGROUND`: added a background subshader when rendering a 3D geometry.
@@ -22,8 +23,7 @@ The following defines fork and reuse the same shader program in different passes
 * `POSTPROCESSING`: added a post-processing pass where the main scene have been render to `uniform sampler2D u_scene;`.
 
 
-
-Depending on the geometry:
+## Geometry defines
 
 * `MODEL_NAME_<NAME>`: only OBJ file import a name. Default is `MODEL_NAME_MESH`
 
@@ -36,7 +36,7 @@ Depending on the geometry:
 * `MODEL_VERTEX_TANGENT`: if the model have a vertex normal attribute will be follow by the name of the attribute (Default: `a_tangent`)
 
 
-Depending on the material (only OBJ import materials):
+## Material defines
 
 * `MATERIAL_NAME_[NAME]`: only OBJ file import a name. Default is `MATERIAL_NAME_DEFAULT`
 
