@@ -62,9 +62,13 @@ Beside for texture uniforms other arguments can be add to `glslViewer`:
 
 * `-l` in the RaspberryPi will draw the viewport in a 500x500 billboard on the top right corner of the screen that let you see the code and the shader at the same time. While in MacOS and Linux will display the windows always-on-top (this requires GLFW 3.2).
 
-* `--cursor` show cursor.
+* '-f' run in fullscreen mode
+
+* '-ss' run in screensaver mode (fullscreen mode and any mouse or key event will exit)
 
 * `--headless` headless rendering. Very useful for making images or benchmarking.
+
+* '-p <OSC_LISTENTING_PORT>' listen for OSC commands
 
 * `-I<include_folder>` add an include folder to default for `#include` files
 
