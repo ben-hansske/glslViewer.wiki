@@ -14,7 +14,7 @@ sudo apt-get update
 * Install through `apt`
 
 ```bash
-sudo apt install glslViewer
+sudo apt install glslviewer
 ```
 
 ## Dowloading .deb Release Packages
