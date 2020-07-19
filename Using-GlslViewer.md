@@ -138,15 +138,25 @@ u_myVec3,0.0,0.5,0.0
 
 * `files`                           return a list of files.
 
+* `reload[,<filename>]`             reload one or all files
+
+* `update`                          force all uniforms to be updated
+
+* `fullFps[,on|off]`                go to full FPS or not
+
+* `cursor[,on|off]`                 show/hide cursor
+
 * `buffers[,on|off]`                return a list of buffers as their uniform name, if it's `on` it will show them on screen.
 
-* `models`                          return a list of all models
+* `textures[,on|off]`               return a list of the textures or show/hide them on the viewport
 
-* `model,<NAME>`                    return a list of mesh properties, vertex attributes and defines for a given model
+* `grid[,on|off]`                   show/hide grid
 
-* `materials`                       return a list defines for a given material
+* `axis[,on|off]`                   show/hide axis
 
-* `material,<NAME>`                 return the defines for a given model
+* `bboxes[,on|off]`                 show/hide bounding box
+
+* `histogram[,on|off]`              show/hide histogram
 
 * `defines`                         return a list of active defines
 
@@ -162,8 +172,56 @@ u_myVec3,0.0,0.5,0.0
 
 * `camera_position[,<x>,<y>,<z>]`   get or set the camera position.
 
+* `camera_fov[,<field_of_view>]`    get or set the camera field of view.
+
+* `camera_exposure[,<aper.>,<shutter>,<sensit.>]`  get or set the camera exposure values.
+
+* `lights`                          get all light data.
+
+* `light_position[,<x>,<y>,<z>]`    get or set the light position.
+
+* `light_color[,<r>,<g>,<b>]`       get or set the light color.
+
+* `light_falloff[,<value>]`         get or set the light falloff distance.
+
+* `light_intensity[,<value>]`       get or set the light intensity.
+
+* `models`                          return a list of all models
+
+* `model,<NAME>`                    return a list of mesh properties, vertex attributes and defines for a given model
+
+* `materials`                       return a list defines for a given material
+
+* `material,<NAME>`                 return the defines for a given model
+
+* `blend[,<alpha|add|multiply|screen|substract>]`   get or set the blending modes
+
+* `culling[,<none|front|back|both>]` get or set the culling modes
+
+* `dynamic_shadows[,on|off]`        get or set dynamic shadows
+
+* `depth_test[,on|off]`             turn on/off depth test
+
+* `cubemap[,on|off]`                show/hide cubemap
+
+* `skybox[,on|off]`                 show/hide skybox
+
+* `skybox_ground[,<r>,<g>,<b>]`     get or set the ground color of the skybox.
+
+* `skybox_elevation[,<sun_elevation>]`  get or set the sun elevation (in rads) of the skybox.
+
+* `skybox_azimuth[,<sun_azimuth>]`  get or set the sun azimuth (in rads) of the skybox.
+
+* `skybox_turbidity[,<sky_turbidty>]` get or set the sky turbidity of the skybox.
+
+* `model_position[,<x>,<y>,<z>]`    get or set the model position.
+
+* `floor[,on|off|subD_level]`       show/hide floor or presice the subdivision level
+
 * `screenshot[,<filename>]`         save a screenshot to a filename.
 
 * `sequence,<A_sec>,<B_sec>`        save a sequence of images from A to B second.
+
+* `wait,<seconds>`                  wait `<seconds>` until executing the next command
 
 * `q`, `quit` or `exit`:            close glslViewer
