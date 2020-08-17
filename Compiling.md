@@ -201,12 +201,7 @@ make install
 
 ```
 git clone https://github.com/patriciogonzalezvivo/glslViewer.git
-```
-
-* Clone the GLFW project in the include dir:
-```
-cd glslViewer/include
-git clone https://github.com/glfw/glfw
+git submodule update --init
 ```
 
 * Download [PreMake 5.0](https://github.com/premake/premake-core/releases)
