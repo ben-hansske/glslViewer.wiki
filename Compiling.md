@@ -20,12 +20,12 @@ This is particularly useful when compiling for the RaspberryPi because depending
 GLFW and GBM are the main dependency you should install before compiling. The rest are provided with GlslViewer. Depending on your OS and distribution you can get them though a package manager or compiling them by source. Following you will find different formulas that have work for other people. 
 
 * Linux
-  - [Ubuntu](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling-GlslViewer#a-compiling-on-ubuntu-and-other-debian-distributions-with-glfw)
-  - [Raspbian](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling-GlslViewer#c-compiling-for-raspberrypi-with-glfw-gbm-or-vc)
-  - [Arch](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling-GlslViewer#d-compiling-on-arch-linux)
-  - [Fedora](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling-GlslViewer#b-compiling-on-fedora-distributions-with-glfw)
-* [MacOS](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling-GlslViewer#e-compiling-on-macos)
-* [Windows 10](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling-GlslViewer#f-compiling-on-windows)
+  - [Ubuntu](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling#a-compiling-on-ubuntu-and-other-debian-distributions-with-glfw)
+  - [Raspbian](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling#c-compiling-for-raspberrypi-with-glfw-gbm-or-vc)
+  - [Arch](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling#d-compiling-on-arch-linux)
+  - [Fedora](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling#b-compiling-on-fedora-distributions-with-glfw)
+* [MacOS](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling#e-compiling-on-macos)
+* [Windows 10](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling#f-compiling-on-windows)
 
 **Note:** you need to install the GIT client by your self
 
