@@ -19,9 +19,6 @@ This is particularly useful when compiling for the RaspberryPi because depending
 
 GLFW and GBM are the main dependency you should install before compiling. The rest are provided with GlslViewer. Depending on your OS and distribution you can get them though a package manager or compiling them by source. Following you will find different formulas that have work for other people. 
 
-
-
-
 * Linux
   - [Ubuntu](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling#a-compiling-on-ubuntu-and-other-debian-distributions-with-glfw)
   - [Raspbian](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling#c-compiling-for-raspberrypi-with-glfw-gbm-or-vc)
@@ -31,12 +28,6 @@ GLFW and GBM are the main dependency you should install before compiling. The re
 * [Windows 10](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling#f-compiling-on-windows)
 
 **Note:** you need to install the GIT client by your self
-
-If you have ffmpeg install in your system you can compile glslViewer with support for: video files, capture devices and network streaming by doing:
-
-```
-make LIBAV=true
-```
 
 ## A. Compiling on Ubuntu and other Debian distributions (with GLFW)
 
