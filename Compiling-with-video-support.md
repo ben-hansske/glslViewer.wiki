@@ -9,7 +9,7 @@ brew install ffmpeg
 * **Linux**:
 
 ```
-sudo apt install ffmpeg libavcodec-dev libavfilter-dev libavdevice-dev libavformat-dev libavutil-dev
+sudo apt install ffmpeg libavcodec-dev libavcodec-extra libavfilter-dev libavfilter-extra libavdevice-dev libavformat-dev libavutil-dev libswscale-dev libv4l-dev libjpeg-dev libpng-dev libtiff-dev
 ```
 
 And then compile with the following argument
