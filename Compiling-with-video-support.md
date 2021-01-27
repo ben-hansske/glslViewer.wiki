@@ -18,3 +18,11 @@ And then compile with the following argument
 make LIBAV=true
 sudo make install
 ```
+
+Once you compile GlslViewer with LibAV support you can open video files, capture devices and streaming URLs in the same way you load any other image texture. 
+
+```
+glslViewer test.frag test.mp4
+glslViewer test.frag /dev/video0
+glslViewer test.frag rtsp://wowzaec2demo.streamlock.net/vod/mp4:BigBuckBunny_115k.mov
+```
