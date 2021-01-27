@@ -35,10 +35,12 @@ glslViewer 3D/00_pipeline/00_background.frag 3D/00_pipeline/head.ply
 
 ## 3. Loading Textures
 
-You can load PNGs and JPEGs images to a shader. They will be automatically loaded and assigned to a uniform name according to the order they are passed as arguments: ex. `u_tex0`, `u_tex1`, etc. Also the resolution will be assigned to `vec2` uniform according to the texture uniform's name: ex. `u_tex0Resolution`, `u_tex1Resolution`, etc.
+You can load images (PNG, JPEG, TGA, BMP, HDR, PSD, GIF) or videos (files like MOV, MP4; capture devices like `/dev/video0`; or streamming urls like: RTSP, RTMP, HTTP, HTTPS) to a shader. They will be automatically loaded and assigned to a uniform name according to the order they are passed as arguments: ex. `u_tex0`, `u_tex1`, etc. Also the resolution will be assigned to `vec2` uniform according to the texture uniform's name: ex. `u_tex0Resolution`, `u_tex1Resolution`, etc.
 
 ```bash
 glslViewer 2D/00_tests/test.frag 2D/00_tests/test.png
+glslViewer 2D/00_tests/test.frag /dev/video0
+glslViewer 2D/00_tests/test.frag rtsp://wowzaec2demo.streamlock.net/vod/mp4:BigBuckBunny_115k.mov
 ```
 
 In case you want to assign custom names to your textures uniforms you must specify the name with a flag before the texture file. For example to pass the following uniforms `uniform sampled2D imageExample;` and  `uniform vec2 imageExampleResolution;` is defined in this way:
@@ -122,7 +124,7 @@ u_myVec3,0.0,0.5,0.0
 
 * `mouse`                           return the mouse position.
 
-* `fps`                             return `u_fps`, the number of frames per second.
+* `fps[,<fps_number>]`              return or set the number of frames per second.
 
 * `delta`                           return `u_delta`, the secs between frames.
 
