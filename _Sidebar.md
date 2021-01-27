@@ -13,6 +13,15 @@
 
 * Convention: 
     * [Defines](https://github.com/patriciogonzalezvivo/glslViewer/wiki/GlslViewer-DEFINES)
+
+
+Once you compile GlslViewer with LibAV support you can load video files ( like `*.mov`, `*.mp4`, etc), capture devices (like `/dev/video0`), or streaming URLs in the same way you load other image textures.
+
+```bash
+glslViewer test.frag test.mp4
+glslViewer test.frag /dev/video0
+glslViewer test.frag rtsp://wowzaec2demo.streamlock.net/vod/mp4:BigBuckBunny_115k.mov
+``` 
          * [Platform](https://github.com/patriciogonzalezvivo/glslViewer/wiki/GlslViewer-DEFINES#platform-defines)
          * [Buffers & Render Passes](https://github.com/patriciogonzalezvivo/glslViewer/wiki/GlslViewer-DEFINES#buffers-and-render-passes)
          * [Geometry Attributes](https://github.com/patriciogonzalezvivo/glslViewer/wiki/GlslViewer-DEFINES#geometry-defines)
