@@ -22,7 +22,21 @@ sudo make install
 Once you compile GlslViewer with LibAV support you can open video files, capture devices and streaming URLs in the same way you load any other image texture. 
 
 ```
-glslViewer test.frag test.mp4
-glslViewer test.frag /dev/video0
-glslViewer test.frag rtsp://wowzaec2demo.streamlock.net/vod/mp4:BigBuckBunny_115k.mov
+glslViewer shader.frag video.mp4
+glslViewer shader.frag /dev/video0
+glslViewer shader.frag rtsp://wowzaec2demo.streamlock.net/vod/mp4:BigBuckBunny_115k.mov
+```
+
+On **MacOS** there is no file representation of the capture devices, for that particular case there is a program argument you can use to load the cards using the AVFoundation id number.
+
+1. First learn what is the id of the capture device you want to load
+
+```
+ffmpeg -f avfoundation -list_devices on
+```
+
+2. Then run glslViewer to load that particular device. In this case it will load the first capture card detected by AVFoundation
+
+```
+glslViewer shader.frag --video 0
 ```
