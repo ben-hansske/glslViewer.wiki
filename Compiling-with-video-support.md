@@ -1,6 +1,6 @@
 Beside the if you use GLFW, GBM/DRM or Video Core IV drivers if you want to load video files, capture devices or streaming URL you will need [`libav`](https://libav.org/) dependencies (same libraries behind the amazing FFMPEG). To install those dependencies please do
 
-* **Linux**:
+## On **Linux**
 
 Install Libav libraries
 
@@ -23,7 +23,7 @@ glslViewer shader.frag rtsp://wowzaec2demo.streamlock.net/vod/mp4:BigBuckBunny_1
 glslViewer shader.frag /dev/video0
 ```
 
-* **MacOS**:
+## On **MacOS**
 
 Install libav libraries through ffmpeg
 
