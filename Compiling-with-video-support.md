@@ -23,6 +23,12 @@ glslViewer shader.frag rtsp://wowzaec2demo.streamlock.net/vod/mp4:BigBuckBunny_1
 glslViewer shader.frag /dev/video0
 ```
 
+**Note**: on RaspberryPi with VC driver support you can open the RespberryPi Cam with MMAL support which should give you 60fps at 1080p! by doing:
+
+```
+glslViewer shader.frag --video 0
+```
+
 ## On **MacOS**
 
 Install libav libraries through ffmpeg
