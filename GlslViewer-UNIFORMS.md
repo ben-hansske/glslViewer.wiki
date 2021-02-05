@@ -2,6 +2,8 @@
 
 * `uniform sampler2D u_tex[number]`: default textures names
 
+* `uniform int u_frame;`: frame number
+
 * `uniform float u_time;`: shader playback time (in seconds)
 
 * `uniform float u_delta;`: delta time between frames (in seconds)
