@@ -67,7 +67,8 @@ sudo make install
 Install the GLFW 3 library, build tools are already included in the base install.
 
 ```bash
-sudo dnf install mesa-libGLU-devel glfw-devel libXi-devel
+sudo dnf install mesa-libGLU-devel glfw-devel libXi-devel gcc-c++ libXxf86vm-devel
+sudo yum install libXdamage-devel
 ```
 
 Download the glslViewer code, compile and install:
