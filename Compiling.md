@@ -1,23 +1,28 @@
-There are three drivers to use when create the OpenGL context and GlslViewer is compiled under one of them:
+There are three "drivers" to use when create the OpenGL context for GlslViewer:
 
-* **GLFW** windowing system (Linux, MacOS and Windows)
+* **GLFW** a cross platform windowing system which brings support for all Linux, MacOS and Windows OS.
 
-* **GBM** Linux direct rendering manager or DRM (Linux only, default in RaspberryPI 4)
+* **KMS** this use Linux direct rendering manager or DRM to create a GL context without X11. it's the default for RaspberryPi's v4 (you will need to set up you GL Drivers to "fake KMS").
 
-* **Vide Core IV** drivers (default for Raspberry PI previous to v4)
+* **VideoCore IV** which also creates a context without X11 and is the legacy drivers for Raspberry PI previous to v4.
 
 Although the `Makefile` will choose the best one for your OS (except Windows that requires [preMake](https://premake.github.io/) ), you can force the make script to specifying one by using the `DRIVER=` argument follow by: `glfw`, `gbm` or `vc`. So it might looks like:
 
 ```
 make DRIVER=glfw
-make DRIVER=gbm
+make DRIVER=fake_kms
 or
-make DRIVER=vc
+make DRIVER=legacy
 ```
 
-This is particularly useful when compiling for the RaspberryPi because depending you want to use it in an X11 environment or directly from the console. Also depends the version of the GPU chip and/or you have full or Fake KMS enabled.
+This is particularly useful when compiling for the RaspberryPi because you can choose between working on a X11 environment or directly from the console (default behavior in RPi). Note that if you have a Raspberry Pi 4 you will need to choose "Fake KMS" as your GL Driver.
 
-GLFW and GBM are the main dependency you should install before compiling. The rest are provided with GlslViewer. Depending on your OS and distribution you can get them though a package manager or compiling them by source. Following you will find different formulas that have work for other people. 
+This also means unless you are in a Raspberry Pi 3 or under, you will need to install some dependencies:
+* GLFW
+* GBM: only for RaspberryPi 4 
+* FFMPEG: read more about this in "[compiling with video support](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling-with-video-support)" only if you want support for videos
+
+The following are the different steps depending on your OS: 
 
 * Linux
   - [Ubuntu](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Compiling#a-compiling-on-ubuntu-and-other-debian-distributions-with-glfw)
@@ -90,11 +95,11 @@ sudo apt-get install glslviewer
 
 So I highly recommend compiling from source with one of the following options.
 
-### C.a Compiling through GLFW (any RaspberryPi)
+### C.a Compiling `glwf` to run on a X11 windows system on RaspberryPi
 
 Raspbian is a Debian distribution so this option is similar to A. It's important to understand that the resulting binaries will only run inside a X11 window manager.
 
-### C.b Compiling for VideoCore IV drivers (Raspberry Pi before version 4)
+### C.b Compiling `legacy`: using VideoCore IV drivers (Raspberry Pi before version 4)
 
 Video Core IV drivers and libraries already comes on Raspbian distributions, so you don't need to install any dependency. You just need to clone and compile: 
 
@@ -106,7 +111,7 @@ make
 sudo make install
 ```
 
-### C.c Compiling for VideoCore VI drivers (Raspberry Pi version 4 and up)
+### C.c Compiling `fake_kms` using the newer VideoCore VI drivers on Raspberry Pi version 4 and up
 
 Raspberry Pi v4, at the moment of writing this, has no full KMS driver, because the GPU is different from the previous ones. Instead of using the vc libraries, you will need to use the DRM/GBM.
 
