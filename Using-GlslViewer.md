@@ -58,9 +58,9 @@ Beside for texture uniforms other arguments can be add to `glslViewer`:
 * `-w <pixels>` or `--width <pixels>`  set the width of the billboard
 * `-h <pixels>` or `--height <pixels>` set the height of the billboard
 
-* `-e <command>` execute command when start. Multiple `-e` flags can be chained
+* `-e <command>` execute [command](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#console-in-commands) when start. Multiple `-e` flags can be chained
 
-* `-E <command>` execute command then exit
+* `-E <command>` execute [command](https://github.com/patriciogonzalezvivo/glslViewer/wiki/Using-GlslViewer#console-in-commands) then exit
 
 * `-l` in the RaspberryPi will draw the viewport in a 500x500 billboard on the top right corner of the screen that let you see the code and the shader at the same time. While in MacOS and Linux will display the windows always-on-top (this requires GLFW 3.2).
 
