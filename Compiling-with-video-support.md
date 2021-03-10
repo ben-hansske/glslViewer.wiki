@@ -66,7 +66,7 @@ glslViewer shader.frag /dev/video0
 
 This for the moment only works on all Raspberry Pi models except on RaspberryPi 4 which have a different video chip and drivers. Previous versions to RPi v4 can do GPU decoding of RespberryPi Cameras through MMAL or H264 video files through OpenMax at surprisingly fast speeds like 60fps at 1080p!!
 
-To open the video camera stream use the `--video <widthxheightxfps>` argument similarly that MacOS but follow by the desired width, height and fps.
+To open the video camera stream use the `--video ...` argument (similarly that MacOS) but follow by the desired width, height, fps and rotation: `--video <widthxheight>[xfps][xrotation]`. (note the fps and rotation are optative)
 
 ```
 glslViewer examples/2D/00_tests/test.frag --video 1920x1080x30
