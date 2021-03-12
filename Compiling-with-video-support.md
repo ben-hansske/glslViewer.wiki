@@ -72,8 +72,16 @@ To open the video camera stream use the `--video ...` argument (similarly that M
 glslViewer examples/2D/00_tests/test.frag --video 1920x1080x30
 ```
 
-To open H264 video files just add the path to it. For the moment it needs to finish on the `.h264` extension otherwise will be picked up by the cpu-based ffmpeg decoder (if it's present).
+To open H264 video files just add the path to it. For the moment it needs to be a raw H264 file (finishing on the `.h264` extension) otherwise will be picked up by the cpu-based ffmpeg decoder (if it's present). 
+
+You can test with the big bunny example present on all Raspbian distributions:
 
 ```
 glslViewer examples/2D/00_tests/test.frag /opt/vc/src/hello_pi/hello_video/test.h264
+```
+
+Or convert a your own file using ffmpeg:
+
+```
+ffmpeg -i test.mp4 -vcodec copy -an -bsf:v h264_mp4toannexb test.h264
 ```
