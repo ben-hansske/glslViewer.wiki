@@ -6,7 +6,7 @@ Decode videos files, capture devices or streaming URL on the CPU you will need [
 Install libav libraries through ffmpeg
 
 ```
-brew install ffmpeg
+brew install ffmpeg --build-from-source
 ```
 
 And then compile with the following argument
