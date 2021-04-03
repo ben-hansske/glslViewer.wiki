@@ -160,6 +160,8 @@ u_myVec3,0.0,0.5,0.0
 
 * `histogram[,on|off]`              show/hide histogram
 
+* `error_screen[,on|off]`           show/hide magenta error screen on error. When off will keep playing the previous code.
+
 * `defines`                         return a list of active defines
 
 * `define,<KEYWORD>[,<VALUE>]`      add a define to the shader
