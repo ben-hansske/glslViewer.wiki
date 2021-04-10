@@ -20,7 +20,7 @@ The following defines fork and reuse the same shader program in different passes
 
 * `BUFFER_[NUMBER]`: added extra buffer passes through branching subshader. Each time you add a `uniform sampler2D u_buffer[NUMBER];`, glslViewer will run another version of the same shader code but with the `#define BUFFER_[NUMBER]` on top and save the content into `u_buffer[NUMBER]` texture buffer. This way you can code different buffers with a single source file. Please take a look to [this examples](https://github.com/patriciogonzalezvivo/glslViewer/tree/master/examples/2D/03_buffers) to see how this works.
 
-* `POSTPROCESSING`: added a post-processing pass where the main scene have been render to `uniform sampler2D u_scene;`.
+* `POSTPROCESSING`: added a post-processing pass where the main scene have been render to `uniform sampler2D u_scene;` and `uniform sampler2D u_sceneDepth;`.
 
 
 ## Geometry defines
