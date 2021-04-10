@@ -42,6 +42,12 @@
 
 * `uniform mat4 u_lightMatrix`: Light Matrix for reprojecting shadows
 
+Only on 3D scenes (when you load a geometry)
+
+* `uniform sampler2D u_scene`: color texture buffer of the scene, available on `POSTPROCESSING` subshader. [Learn more about it here](https://github.com/patriciogonzalezvivo/glslViewer/wiki/GlslViewer-DEFINES#buffers-and-render-passes)
+
+* `uniform sampler2D u_sceneDepth`: color texture buffer of the scene, available on `POSTPROCESSING` subshader. [Learn more about it here](https://github.com/patriciogonzalezvivo/glslViewer/wiki/GlslViewer-DEFINES#buffers-and-render-passes)
+
 * `uniform sampler2D u_ligthShadowMap`: Shadow map
 
 * `uniform samplerCube u_cubeMap`:  loaded cubemap
