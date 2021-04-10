@@ -2,7 +2,7 @@
 
 * `uniform sampler2D u_tex[number]`: default textures names
 
-* `uniform sampler2D u_buffer[number]`: extra buffers containing forked subshaders using `#define BUFFER_[number]` [learn more about this here](https://github.com/patriciogonzalezvivo/glslViewer/wiki/GlslViewer-DEFINES#buffers-and-render-passes)
+* `uniform sampler2D u_buffer[number]`: extra buffers containing forked the `BUFFER_[number]` subshaders. [learn more about this here](https://github.com/patriciogonzalezvivo/glslViewer/wiki/GlslViewer-DEFINES#buffers-and-render-passes)
 
 * `uniform int u_frame;`: frame number
 
