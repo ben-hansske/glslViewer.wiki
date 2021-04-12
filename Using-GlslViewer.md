@@ -224,9 +224,9 @@ u_myVec3,0.0,0.5,0.0
 
 * `screenshot[,<filename>]`         save a screenshot to a filename.
 
-* `sequence,<A_sec>,<B_sec>`        save a sequence of images from A to B second.
-
 * `max_mem_in_queue[,<bytes]`       get or set the maximum amount of ram in bytes which is used to queue up images generate by the `sequence` command for saving to disk. Note: a low amount of memory can and will result in a bad multicore utilisation. Therefore: tune this number carefully!
+
+* `sequence,<A_sec>,<B_sec>`        save a sequence of images from A to B second.
 
 * `wait,<seconds>`                  wait `<seconds>` until executing the next command
 
